@@ -3,6 +3,9 @@
 
 A simple Student Management System developed using Angular to manage student records.
 
+## Live Demo
+[Click here to view the Student Management System](https://student-management-ui-green.vercel.app/)
+
 ## Technologies Used
 - Angular
 - TypeScript
