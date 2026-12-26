@@ -57,13 +57,14 @@ src/
 ## Screenshots
 
 ### Student List
-![Student List](screenshots/student-list.png)
+![Student List](screenshots/student-list.png.jpeg)
 
 ### Student Search
-![Student Search](screenshots/student-search.png)
+![Student Search](screenshots/student-search.png.jpeg)
 
 ### Edit Student Form
-![Edit Student Form](screenshots/student-edit-form.png)
+![Edit Student Form](screenshots/student-edit-form.png.jpeg)
+
 
 
 ## Author
