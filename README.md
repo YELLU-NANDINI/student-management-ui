@@ -53,8 +53,18 @@ src/
 
 5. Open `http://localhost:4200/` in your browser.
 
+
 ## Screenshots
-Screenshots of the application will be added here.
+
+### Student List
+![Student List](screenshots/student-list.png)
+
+### Student Search
+![Student Search](screenshots/student-search.png)
+
+### Edit Student Form
+![Edit Student Form](screenshots/student-edit-form.png)
+
 
 ## Author
 Nandini
